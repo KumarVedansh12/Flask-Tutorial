@@ -4,3 +4,4 @@ it usese in personal website, blog website ,student authentication sytem , erp ,
 light weight , easy to learn ,flexiable ,large community support 
 (__name__) -> special python variable hai agar ise directlly use karna hota hai to iski value main me store karni hoti hai jisse flask start ho pata hai 
 :debug -> debug true is liye karte hain ki jb tak serve live hai to restart ki jarurat nahi padti bus save karo aur vo server pe update ho jata hai 
+Query Parameter -> ye server ka hi part hota hai jo extra information bhejta hai server ko
