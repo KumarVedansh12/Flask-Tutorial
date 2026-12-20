@@ -6,22 +6,17 @@
     <title>Hello World Page</title>
 </head>
 <body>
-   <h2>Welcome </h2>
-   {%if is_logged_in %}
-   <h1>Welcome Back !!</h1>
-   {% else %}
-   <h2>Please Login</h2>
-   {%endif%}
-
-
-   {% if marks >= 90 %}
-   <h2>Grade A</h2>
-   {% elif marks >= 75 %}
-   <h2>Grade B</h2>
-   {% elif marks >=50 %}
-   <h2>Grade C</h2>
-   {% else %}
-   <h1>fail</h1>
-   {% endif %}
+    <h2>Course : </h2>
+    <ul>
+   {% for courses in course %}
+   <h2>{{loop.index0}} {{courses}}</h2>
+   {% endfor %}
+   </ul>
+   <hr>
+   <ul>
+   {% for key,value in student.items() %}
+   <li>{{key}} : {{value}}</li>
+   {% endfor %}
+   </ul>
 </body>
 </html>
