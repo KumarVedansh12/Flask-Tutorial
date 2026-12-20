@@ -4,11 +4,17 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    name="Vedansh"
-    course="Flask"
+    first_name="Vedansh"
+    last_name="Upadhyay"
+    course=[
+        "Flask",
+        "Django",
+        "FastApi"
+    ]
     city="Kanpur"
     return render_template("index.html",
-                           name=name,
+                           first_name=first_name,
+                           last_name=last_name,
                            course=course,
                            city=city)
 
