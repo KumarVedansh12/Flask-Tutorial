@@ -4,18 +4,15 @@ app =Flask(__name__)
 
 @app.route("/")
 def home():
-    course=[
-        "Python",
-        "Django",
-        "Flask",
-        "FastApi"
-    ]
-    student = {
-        "name":"Vedansh",
-        "course":"Flask",
-        "City":"Kanpur"
-    }
-    return render_template("index.html", course=course, student=student)
+    return render_template("index.html")
+
+@app.route("/about")
+def about():
+    return render_template("about.html")
+
+@app.route("/contact")
+def contact():
+    return render_template("contact.html")
 
 if __name__ == "__main__":
     app.run(debug=True)
