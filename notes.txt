@@ -6,4 +6,4 @@ light weight , easy to learn ,flexiable ,large community support
 :debug -> debug true is liye karte hain ki jb tak serve live hai to restart ki jarurat nahi padti bus save karo aur vo server pe update ho jata hai 
 Query Parameter -> ye server ka hi part hota hai jo extra information bhejta hai server ko
 JINJA2 -> default template engine hai flask ka / JINJA2 html ke andar python data ko display karane ki permisson deta hai / help karta hai dyanamiv banane me
-
+STATIC FILES -> server pe store hoti hai aur browser pe serve ki jati hai
